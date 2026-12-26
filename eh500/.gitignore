@@ -1,0 +1,9 @@
+/.venv/
+/local-captures/
+/desktop/native/BuildRuntime.g.cs
+*.exe
+*.dll
+*.etl
+*.pcap*
+__pycache__/
+*.py[cod]
